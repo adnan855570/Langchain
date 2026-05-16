@@ -1,0 +1,15 @@
+LangChain Document Loaders
+=========================
+
+This is a sample text file for testing document loaders in LangChain.
+
+Document loaders help you load data from various sources (text files, PDFs,
+web pages, databases) into Document objects that can be used for:
+
+- Retrieval Augmented Generation (RAG)
+- Text splitting and chunking
+- Embedding and vector storage
+- Question answering over documents
+
+You can use TextLoader from langchain_community.document_loaders to load
+this file and process its content with your LLM application.

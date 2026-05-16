@@ -1,0 +1,12 @@
+# Environment and secrets — never commit API keys or tokens
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+.cursorignore

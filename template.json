@@ -1,0 +1,18 @@
+{
+    "name": null,
+    "input_variables": [
+        "length",
+        "paper",
+        "style"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "You are an advanced AI assistant tasked with summarizing research papers.\n\nPaper Title:\n{paper}\n\nInstructions:\n- Provide a summary of the above paper.\n- Write the summary in a {style} style.\n- The length of the summary should be {length}.\n- Focus on the main objective, methodology, findings, and significance of the paper.\n- Make sure the language is clear and easy to understand.\n- Avoid jargon unless necessary and explain any technical terms used.",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
+
