@@ -1,12 +1,39 @@
-# Environment and secrets — never commit API keys or tokens
-.env
-.env.local
-.env.*.local
-
-# Virtual environment
-venv/
+# Python virtual environments
 .venv/
+venv/
 env/
-ENV/
 
-.cursorignore
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# IDE configuration
+.vscode/
+.cursor/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
