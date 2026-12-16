@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"sessions": {
+		"be4435f6-300f-4f34-9f33-e99f645f1c2d": {
+			"sessionId": "be4435f6-300f-4f34-9f33-e99f645f1c2d",
+			"transcriptPath": "C:\\Users\\Admin\\.claude\\projects\\D--LangChain\\be4435f6-300f-4f34-9f33-e99f645f1c2d.jsonl",
+			"updatedAt": "2026-12-16T19:25:00.312Z",
+			"source": "claude"
+		},
+		"1125e673-1674-4da5-af56-5f17ea76df70": {
+			"sessionId": "1125e673-1674-4da5-af56-5f17ea76df70",
+			"transcriptPath": "C:\\Users\\Admin\\.claude\\projects\\D--LangChain\\1125e673-1674-4da5-af56-5f17ea76df70.jsonl",
+			"updatedAt": "2026-12-16T20:13:53.044Z",
+			"source": "claude"
+		}
+	}
+}
