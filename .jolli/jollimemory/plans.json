@@ -35,7 +35,25 @@
 				}
 			},
 			"sourcePath": "D:\\LangChain\\.jolli\\jollimemory\\skills\\claude\\ponytail-ponytail-review-d45b3d97.md",
-			"commitHash": null
+			"commitHash": "38e9d9257f5af09dbe6d814ff3a7510d26a9ba6e",
+			"contentHashAtCommit": "ac466b157be90def209b8d3bd9d8b014945e64eb7e395270c3c84bd071c79b7f",
+			"archivedTotals": {
+				"invocationCount": 1,
+				"usage": {
+					"input": 12,
+					"cached": 37220,
+					"output": 4868,
+					"confidence": "attributed"
+				},
+				"usageBySession": {
+					"claude:1125e673-1674-4da5-af56-5f17ea76df70": {
+						"input": 12,
+						"cached": 37220,
+						"output": 4868,
+						"confidence": "attributed"
+					}
+				}
+			}
 		}
 	}
 }

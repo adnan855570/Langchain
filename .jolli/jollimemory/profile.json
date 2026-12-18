@@ -1,3 +1,11 @@
 {
-	"manuallyDisabled": false
+	"manuallyDisabled": false,
+	"cutoverAttemptedAtMs": 1797452162149,
+	"cutoverFence": {
+		"reason": "cutover to sqlite",
+		"at": "2026-12-16T20:16:02.260Z",
+		"tips": {
+			"D:\\LangChain": "d6c438a4f7b67581d0b3ff9586a742696510a474"
+		}
+	}
 }
